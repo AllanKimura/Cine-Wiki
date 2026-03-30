@@ -1,0 +1,26 @@
+header{
+    width: 100vw;
+    height: 64px;
+    overflow: hidden;
+    position: fixed;
+    background-color: var(--corPrimaria);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav{
+    max-width: 1140px;
+    height: auto;
+    display: flex;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+}
+
+.menuItem{
+    color: var(--texto);
+    margin: 0 24px;
+}

@@ -1,0 +1,57 @@
+:root {
+  --corPrimaria: #8B5CF6;
+  --texto: #F9FAFB;
+  --textSecundario: #9CA3AF;
+  --fundo: #0F0B1A;
+  --fundoSecundario: #1A1333;
+  --bordas: #312E81;
+  --hover: #A78BFA;
+  --sans: "";
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px;
+  color: var(--texto);
+  background: var(--fundo);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 14px;
+  }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+h1, h2, h3, h4, p {
+    margin: 0px;
+}
+
+ul, li {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button, input {
+    display: block;
+    font-size: 1rem;
+}
+
+a {
+    text-decoration: none;
+}
